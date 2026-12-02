@@ -1,0 +1,19 @@
+site,voll_bdt_per_kwh,total_cost_mbdt,design,npc,cri,eau_kwh
+CoxsBazar,0.0,1317.615,PV 1950 + wind 0 + bat 0 + bio 0 + dg 0,1317.615,0.473,124919.858
+CoxsBazar,10.0,1334.371,PV 1950 + wind 0 + bat 0 + bio 0 + dg 0,1317.615,0.473,124919.858
+CoxsBazar,25.0,1359.506,PV 1950 + wind 0 + bat 0 + bio 0 + dg 0,1317.615,0.473,124919.858
+CoxsBazar,50.0,1393.869,PV 1950 + wind 0 + bat 0 + bio 100 + dg 0,1363.831,0.51,44786.969
+CoxsBazar,100.0,1417.203,PV 1950 + wind 0 + bat 0 + bio 100 + dg 100,1375.796,0.558,30868.967
+CoxsBazar,200.0,1450.207,PV 1950 + wind 0 + bat 0 + bio 100 + dg 500,1406.406,0.765,16326.75
+CoxsBazar,400.0,1473.44,PV 1950 + wind 0 + bat 0 + bio 200 + dg 1200,1447.554,0.926,4824.539
+CoxsBazar,800.0,1493.24,PV 1950 + wind 0 + bat 0 + bio 200 + dg 1500,1458.843,0.992,3205.343
+CoxsBazar,84.513,,BREAK-EVEN VoLL: cheapest -> cheapest CRI>=0.95,1455.084,0.975,3657.991
+Dhaka,0.0,1351.685,PV 1950 + wind 0 + bat 0 + bio 0 + dg 0,1351.685,0.373,97036.263
+Dhaka,10.0,1364.701,PV 1950 + wind 0 + bat 0 + bio 0 + dg 0,1351.685,0.373,97036.263
+Dhaka,25.0,1384.226,PV 1950 + wind 0 + bat 0 + bio 0 + dg 0,1351.685,0.373,97036.263
+Dhaka,50.0,1412.137,PV 1950 + wind 0 + bat 0 + bio 100 + dg 0,1396.617,0.417,23139.912
+Dhaka,100.0,1424.333,PV 1950 + wind 0 + bat 0 + bio 100 + dg 100,1407.617,0.531,12461.818
+Dhaka,200.0,1441.049,PV 1950 + wind 0 + bat 0 + bio 100 + dg 100,1407.617,0.531,12461.818
+Dhaka,400.0,1465.254,PV 1950 + wind 0 + bat 0 + bio 100 + dg 400,1429.559,0.73,6652.583
+Dhaka,800.0,1486.853,PV 1950 + wind 0 + bat 0 + bio 200 + dg 800,1462.619,0.856,2258.32
+Dhaka,98.083,,BREAK-EVEN VoLL: cheapest -> cheapest CRI>=0.95,1477.341,0.966,1529.835

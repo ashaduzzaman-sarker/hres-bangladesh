@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite it."
+title: "HRES-Bangladesh: climate-resilient hybrid renewable energy system planning for Dhaka and Cox's Bazar"
+version: 1.0.0
+date-released: 2026-11-29
+authors:
+  - family-names: "[SURNAME]"
+    given-names: "[GIVEN NAME]"
+    affiliation: "[AFFILIATION]"
+license: MIT
+repository-code: "https://github.com/[USER]/hres-bangladesh"
+keywords: [hybrid renewable energy, climate resilience, NSGA-II, CMIP6, Bangladesh, TOPSIS]

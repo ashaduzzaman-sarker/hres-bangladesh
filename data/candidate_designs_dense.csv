@@ -1,0 +1,83 @@
+site,name,pv_kw,wind_kw,battery_kwh,biomass_kw,diesel_kw,role
+Dhaka,Grid only,0,0,0,0,0,reference
+Dhaka,PV only (cheapest),1950,0,0,0,0,cheapest
+Dhaka,PV 1500,1500,0,0,0,0,
+Dhaka,PV 2500 (above cap),2500,0,0,0,0,
+Dhaka,PV + small battery 2 MWh,1950,0,2000,0,0,
+Dhaka,PV + medium battery 8 MWh,1950,0,8000,0,0,
+Dhaka,PV + 16.5 MWh battery,1950,0,16500,0,0,battery
+Dhaka,PV + large battery 20 MWh,1950,0,20000,0,0,
+Dhaka,PV + 1000 wind,1950,1000,0,0,0,
+Dhaka,PV + wind + battery,1950,1000,8000,0,0,
+Dhaka,PV + 200 biomass + 1200 diesel,1950,0,0,200,1200,cri095
+Dhaka,PV + 300 biomass + 1100 diesel,1950,0,0,300,1100,hybrid
+Dhaka,PV + 500 biomass + 900 diesel,1950,0,0,500,900,
+Dhaka,PV + 700 biomass + 800 diesel,1950,0,0,700,800,
+Dhaka,PV + 800 biomass + 700 diesel,1950,0,0,800,700,
+Dhaka,PV + 900 biomass + 800 diesel,1950,0,0,900,800,topsis
+Dhaka,PV + 1000 biomass + 700 diesel,1950,0,0,1000,700,
+Dhaka,PV + 1300 biomass + 400 diesel,1950,0,0,1300,400,
+Dhaka,PV + 1500 biomass,1950,0,0,1500,0,
+Dhaka,PV + 700 biomass,1950,0,0,700,0,
+Dhaka,PV + 300 biomass,1950,0,0,300,0,
+Dhaka,PV + 1500 diesel,1950,0,0,0,1500,
+Dhaka,PV + 1000 diesel,1950,0,0,0,1000,
+Dhaka,PV + 500 diesel,1950,0,0,0,500,
+Dhaka,Biomass 1500 only,0,0,0,1500,0,
+Dhaka,Diesel 1500 only,0,0,0,0,1500,
+Dhaka,Biomass 900 + diesel 800 (no PV),0,0,0,900,800,
+Dhaka,PV + bio 200 + diesel 1200 + battery 2 MWh,1950,0,2000,200,1200,
+Dhaka,PV + bio 900 + diesel 800 + battery 4 MWh,1950,0,4000,900,800,
+Dhaka,High firm capacity (bio 500 + diesel 1500),1950,0,0,500,1500,
+Dhaka,Low firm capacity (bio 100 + diesel 800),1950,0,0,100,800,
+CoxsBazar,Grid only,0,0,0,0,0,reference
+CoxsBazar,PV only (cheapest),1950,0,0,0,0,cheapest
+CoxsBazar,PV 1500,1500,0,0,0,0,
+CoxsBazar,PV 2500 (above cap),2500,0,0,0,0,
+CoxsBazar,PV + small battery 2 MWh,1950,0,2000,0,0,
+CoxsBazar,PV + medium battery 8 MWh,1950,0,8000,0,0,
+CoxsBazar,PV + 16.5 MWh battery,1950,0,16500,0,0,battery
+CoxsBazar,PV + large battery 20 MWh,1950,0,20000,0,0,
+CoxsBazar,PV + 1000 wind,1950,1000,0,0,0,
+CoxsBazar,PV + wind + battery,1950,1000,8000,0,0,
+CoxsBazar,PV + 300 biomass + 1200 diesel,1950,0,0,300,1200,cri095
+CoxsBazar,PV + 300 biomass + 1100 diesel,1950,0,0,300,1100,hybrid
+CoxsBazar,PV + 500 biomass + 900 diesel,1950,0,0,500,900,
+CoxsBazar,PV + 700 biomass + 800 diesel,1950,0,0,700,800,
+CoxsBazar,PV + 800 biomass + 700 diesel,1950,0,0,800,700,
+CoxsBazar,PV + 900 biomass + 800 diesel,1950,0,0,900,800,topsis
+CoxsBazar,PV + 1000 biomass + 700 diesel,1950,0,0,1000,700,
+CoxsBazar,PV + 1300 biomass + 400 diesel,1950,0,0,1300,400,
+CoxsBazar,PV + 1500 biomass,1950,0,0,1500,0,
+CoxsBazar,PV + 700 biomass,1950,0,0,700,0,
+CoxsBazar,PV + 300 biomass,1950,0,0,300,0,
+CoxsBazar,PV + 1500 diesel,1950,0,0,0,1500,
+CoxsBazar,PV + 1000 diesel,1950,0,0,0,1000,
+CoxsBazar,PV + 500 diesel,1950,0,0,0,500,
+CoxsBazar,Biomass 1500 only,0,0,0,1500,0,
+CoxsBazar,Diesel 1500 only,0,0,0,0,1500,
+CoxsBazar,Biomass 900 + diesel 800 (no PV),0,0,0,900,800,
+CoxsBazar,PV + bio 300 + diesel 1200 + battery 2 MWh,1950,0,2000,300,1200,
+CoxsBazar,PV + bio 900 + diesel 800 + battery 4 MWh,1950,0,4000,900,800,
+CoxsBazar,High firm capacity (bio 500 + diesel 1500),1950,0,0,500,1500,
+CoxsBazar,Low firm capacity (bio 100 + diesel 800),1950,0,0,100,800,
+Dhaka,PV + 100 bio + 1400 diesel,1950,0,0,100,1400,stress_high_diesel
+Dhaka,PV + 400 bio + 1000 diesel,1950,0,0,400,1000,
+Dhaka,PV + 600 bio + 900 diesel,1950,0,0,600,900,
+Dhaka,PV + 1100 bio + 600 diesel,1950,0,0,1100,600,
+Dhaka,PV + 1400 bio + 300 diesel,1950,0,0,1400,300,
+Dhaka,PV 1800 + bio 500 + diesel 1000,1800,0,0,500,1000,
+Dhaka,PV 2200 + bio 500 + diesel 1000,2200,0,0,500,1000,
+Dhaka,PV + 500 wind + 500 bio + 800 diesel,1950,500,0,500,800,
+Dhaka,PV + 2000 battery + 300 bio + 1000 diesel,1950,0,2000,300,1000,
+Dhaka,No PV bio 800 + diesel 1000,0,0,0,800,1000,
+CoxsBazar,PV + 100 bio + 1400 diesel,1950,0,0,100,1400,stress_high_diesel
+CoxsBazar,PV + 400 bio + 1000 diesel,1950,0,0,400,1000,
+CoxsBazar,PV + 600 bio + 900 diesel,1950,0,0,600,900,
+CoxsBazar,PV + 1100 bio + 600 diesel,1950,0,0,1100,600,
+CoxsBazar,PV + 1400 bio + 300 diesel,1950,0,0,1400,300,
+CoxsBazar,PV 1800 + bio 500 + diesel 1000,1800,0,0,500,1000,
+CoxsBazar,PV 2200 + bio 500 + diesel 1000,2200,0,0,500,1000,
+CoxsBazar,PV + 500 wind + 500 bio + 800 diesel,1950,500,0,500,800,
+CoxsBazar,PV + 2000 battery + 300 bio + 1000 diesel,1950,0,2000,300,1000,
+CoxsBazar,No PV bio 800 + diesel 1000,0,0,0,800,1000,

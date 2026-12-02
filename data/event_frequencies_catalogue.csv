@@ -1,0 +1,11 @@
+site,event_type,prob_per_year,mean_duration_h,max_duration_h,grid_loss_prob,note
+Dhaka,cyclone,0.15,36,72,0.85,"Inland reduced cyclone intensity vs coast"
+Dhaka,flood,0.25,48,96,0.40,"Urban waterlogging more frequent"
+Dhaka,grid_fault,1.80,8,24,1.00,"Feeder outages common; derived from feeder_outages"
+Dhaka,heatwave,0.40,72,120,0.05,"Demand-driven stress; grid usually available"
+Dhaka,combined,0.05,48,84,0.95,"Compound events rare but high impact"
+CoxsBazar,cyclone,0.35,48,96,0.95,"Higher exposure; historical landfalls"
+CoxsBazar,flood,0.40,72,120,0.70,"Storm surge + rainfall"
+CoxsBazar,grid_fault,1.20,12,36,1.00,"Coastal infrastructure vulnerability"
+CoxsBazar,heatwave,0.30,60,100,0.05,"Similar thermal stress"
+CoxsBazar,combined,0.12,60,120,0.98,"Higher compound risk at coast"

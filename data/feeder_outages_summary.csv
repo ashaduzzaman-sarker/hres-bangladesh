@@ -1,0 +1,7 @@
+site,year,n_outages,mean_duration_h,max_duration_h,total_outage_hours,notes
+Dhaka,2023,42,6.8,28,285,"Derived from paper feeder_outages; illustrative annual aggregate"
+Dhaka,2024,38,7.2,22,274,"Slight improvement"
+Dhaka,2025,45,8.1,31,364,"Higher monsoon impact"
+CoxsBazar,2023,28,11.5,48,322,"Fewer but longer coastal events"
+CoxsBazar,2024,31,10.2,36,316,
+CoxsBazar,2025,35,12.8,52,448,"Cyclone-influenced year"

@@ -1,0 +1,15 @@
+site,design_name,robustness_score,critical_service_score,autonomy_score,cri,w_robust,w_crit,w_auto,notes
+Dhaka,Grid only,0.25,0.40,0.00,0.22,0.333,0.333,0.333,"No onsite generation"
+Dhaka,PV only (cheapest),0.55,0.60,0.15,0.43,0.333,0.333,0.333,"Daytime only"
+Dhaka,PV + 16.5 MWh battery,0.72,0.85,0.55,0.71,0.333,0.333,0.333,"Autonomy improves"
+Dhaka,PV + 1500 diesel,0.88,0.90,0.65,0.81,0.333,0.333,0.333,
+Dhaka,PV + 200 bio + 1200 diesel,0.95,0.97,0.92,0.95,0.333,0.333,0.333,"CRI>=0.95 threshold"
+Dhaka,PV + 900 bio + 800 diesel,0.97,0.98,0.95,0.97,0.333,0.333,0.333,"TOPSIS"
+Dhaka,PV + 1500 biomass,0.85,0.88,0.80,0.84,0.333,0.333,0.333,"Fuel availability risk not fully captured"
+CoxsBazar,Grid only,0.20,0.35,0.00,0.18,0.333,0.333,0.333,"Higher event exposure"
+CoxsBazar,PV only (cheapest),0.52,0.58,0.12,0.41,0.333,0.333,0.333,
+CoxsBazar,PV + 16.5 MWh battery,0.70,0.82,0.52,0.68,0.333,0.333,0.333,
+CoxsBazar,PV + 1500 diesel,0.85,0.88,0.62,0.78,0.333,0.333,0.333,
+CoxsBazar,PV + 300 bio + 1200 diesel,0.94,0.96,0.90,0.93,0.333,0.333,0.333,"Slightly harder to reach 0.95 coastal"
+CoxsBazar,PV + 900 bio + 800 diesel,0.96,0.97,0.94,0.96,0.333,0.333,0.333,"TOPSIS coastal"
+CoxsBazar,PV + 1500 biomass,0.83,0.86,0.78,0.82,0.333,0.333,0.333,

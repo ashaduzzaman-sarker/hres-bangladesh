@@ -1,0 +1,13 @@
+event_id,site,event_type,start_hour,duration_h,severity,grid_available,description
+1,Dhaka,cyclone,4200,48,0.8,0,"Synthetic Nor'wester / pre-monsoon severe storm; grid offline"
+2,Dhaka,flood,5100,72,0.6,0.2,"Urban flooding / waterlogging; partial grid"
+3,Dhaka,grid_fault,1800,12,1.0,0,"Major feeder / substation fault"
+4,Dhaka,grid_fault,6500,8,0.9,0,"Secondary feeder outage"
+5,Dhaka,heatwave,3000,96,0.4,1.0,"Prolonged high temperature; demand spike, grid available"
+6,CoxsBazar,cyclone,4300,72,1.0,0,"Bay of Bengal cyclone landfall; full grid loss"
+7,CoxsBazar,cyclone,5800,36,0.7,0,"Secondary cyclone / depression"
+8,CoxsBazar,flood,5200,96,0.7,0.1,"Coastal flooding / storm surge residual"
+9,CoxsBazar,grid_fault,2100,18,1.0,0,"Coastal feeder damage"
+10,CoxsBazar,grid_fault,7000,10,0.85,0,"Post-monsoon outage"
+11,Dhaka,combined,4800,60,0.9,0,"Cyclone + concurrent grid fault"
+12,CoxsBazar,combined,4500,84,1.0,0,"Cyclone + surge + prolonged grid loss"

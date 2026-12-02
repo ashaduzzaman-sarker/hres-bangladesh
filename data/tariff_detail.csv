@@ -1,0 +1,19 @@
+category,voltage,rate_type,rate_BDT_kWh,demand_charge_BDT_kW_month,effective_date,source,notes
+MT-2 Commercial,11 kV,flat,13.93,90,2026-06,BERC,"Paper central tariff"
+MT-2 Commercial,11 kV,peak,17.41,90,2026-06,BERC,"Approx peak window"
+MT-2 Commercial,11 kV,off-peak,12.54,90,2026-06,BERC,
+MT-3 Industry,11 kV,flat,12.85,90,2026-06,BERC,"Paper low end"
+MT-3 Industry,11 kV,peak,16.05,90,2026-06,BERC,
+MT-3 Industry,11 kV,off-peak,11.56,90,2026-06,BERC,
+LT-E Commercial,0.4 kV,flat,15.36,90,2026-06,BERC,"Paper high end"
+LT-A Residential,0.4 kV,slab_0_75,4.63,0,2026-06,BERC,"Not used in paper"
+LT-A Residential,0.4 kV,slab_76_200,5.26,0,2026-06,BERC,
+LT-A Residential,0.4 kV,slab_201_300,5.88,0,2026-06,BERC,
+LT-A Residential,0.4 kV,slab_301_400,7.00,0,2026-06,BERC,
+LT-A Residential,0.4 kV,slab_401_600,9.00,0,2026-06,BERC,
+Bulk 33 kV DPDC/DESCO,,export_credit,10.1825,0,2026,BERC / NM-05,"Dhaka zone"
+Bulk 33 kV BPDB,,export_credit,9.5785,0,2026,BERC / NM-05,"Cox's Bazar / BPDB zone"
+Bulk 33 kV,,export_credit_low,7.4,0,2026,BERC,"Lower bound used in paper"
+Bulk 33 kV,,export_credit_high,10.5,0,2026,BERC,"Upper bound"
+Construction / Temporary,11 kV,flat,16.50,120,2026-06,BERC,"Higher demand charge"
+Irrigation,0.4 kV,flat,4.50,0,2026-06,BERC,"Seasonal"

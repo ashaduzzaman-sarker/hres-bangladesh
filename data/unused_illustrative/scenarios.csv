@@ -1,0 +1,8 @@
+scenario_id,name,climate_case,description
+S0,Baseline,baseline,"Historical weather + load; no climate change factors"
+S1,SSP245_2050,ssp245_2050,"MPI-ESM1-2-LR / ensemble mid-century moderate emissions"
+S2,SSP585_2050,ssp585_2050,"MPI-ESM1-2-LR / ensemble mid-century high emissions"
+S3,SSP245_ACCESS,gcmB_ssp245_2050,"Sensitivity: ACCESS-CM2 SSP2-4.5"
+S4,SSP585_ACCESS,gcmB_ssp585_2050,"Sensitivity: ACCESS-CM2 SSP5-8.5"
+S5,Ensemble_SSP245,ensemble_ssp245_2050,"10-model mean SSP2-4.5"
+S6,Ensemble_SSP585,ensemble_ssp585_2050,"10-model mean SSP5-8.5"

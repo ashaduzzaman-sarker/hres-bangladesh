@@ -1,0 +1,1368 @@
+{
+ "Dhaka": {
+  "site": "Dhaka",
+  "n_alt": 195,
+  "weights": {
+   "critic": {
+    "npc": 0.1702305114089762,
+    "capex": 0.17123705463344768,
+    "co2": 0.11374011400703007,
+    "grid_share": 0.11319881039637471,
+    "eens": 0.0739040117708668,
+    "cri": 0.08417895213383889,
+    "worst_event": 0.09082148511198994,
+    "cri_sidr": 0.10411456766385693,
+    "eau": 0.07857449287361859
+   },
+   "entropy": {
+    "npc": 0.04764150265221344,
+    "capex": 0.04706646211084169,
+    "co2": 0.17511090486592182,
+    "grid_share": 0.17298431038767675,
+    "eens": 0.03779892094754595,
+    "cri": 0.09258745836710848,
+    "worst_event": 0.11461703605793933,
+    "cri_sidr": 0.2297217817677058,
+    "eau": 0.08247162284304672
+   },
+   "equal": {
+    "npc": 0.1111111111111111,
+    "capex": 0.1111111111111111,
+    "co2": 0.1111111111111111,
+    "grid_share": 0.1111111111111111,
+    "eens": 0.1111111111111111,
+    "cri": 0.1111111111111111,
+    "worst_event": 0.1111111111111111,
+    "cri_sidr": 0.1111111111111111,
+    "eau": 0.1111111111111111
+   }
+  },
+  "top10": [
+   {
+    "rank": 1,
+    "label": "PV 1,950 + bio 900 + dg 800",
+    "closeness": 0.8082706446423014,
+    "npc": 1710.989944475614,
+    "capex": 307.5,
+    "co2": 602.5681146190944,
+    "grid_share": 0.1108313929623263,
+    "cri": 1.0,
+    "worst_event": 1.0,
+    "cri_sidr": 0.7874134266053755
+   },
+   {
+    "rank": 2,
+    "label": "PV 1,950 + bio 900 + dg 700",
+    "closeness": 0.807048637599152,
+    "npc": 1707.782237056245,
+    "capex": 305.7,
+    "co2": 602.5171812190944,
+    "grid_share": 0.1108313929623263,
+    "cri": 0.9953701913158732,
+    "worst_event": 0.9861105739476193,
+    "cri_sidr": 0.7555239868350124
+   },
+   {
+    "rank": 3,
+    "label": "PV 1,950 + bio 900 + dg 600",
+    "closeness": 0.806563722952872,
+    "npc": 1704.5745296368757,
+    "capex": 303.9,
+    "co2": 602.4662478190944,
+    "grid_share": 0.1108313929623263,
+    "cri": 0.9938604557303624,
+    "worst_event": 0.9835192838148744,
+    "cri_sidr": 0.7351560117111139
+   },
+   {
+    "rank": 4,
+    "label": "PV 1,950 + bio 1,000 + dg 700",
+    "closeness": 0.8060529603016978,
+    "npc": 1749.015388875216,
+    "capex": 325.7,
+    "co2": 401.5578148572501,
+    "grid_share": 0.0738848746390232,
+    "cri": 1.0,
+    "worst_event": 1.0,
+    "cri_sidr": 0.8502204739498552
+   },
+   {
+    "rank": 5,
+    "label": "PV 1,950 + bio 1,000 + dg 600",
+    "closeness": 0.8056859230558087,
+    "npc": 1745.827347622514,
+    "capex": 323.9,
+    "co2": 401.5359862572501,
+    "grid_share": 0.0738848746390232,
+    "cri": 0.9953701913158732,
+    "worst_event": 0.9861105739476193,
+    "cri_sidr": 0.822039939462777
+   },
+   {
+    "rank": 6,
+    "label": "PV 1,950 + bio 1,000 + dg 500",
+    "closeness": 0.805575888902586,
+    "npc": 1742.6393063698124,
+    "capex": 322.1,
+    "co2": 401.5141576572501,
+    "grid_share": 0.0738848746390232,
+    "cri": 0.9938604557303624,
+    "worst_event": 0.9835192838148744,
+    "cri_sidr": 0.8001423683685412
+   },
+   {
+    "rank": 7,
+    "label": "PV 1,950 + bio 800 + dg 900",
+    "closeness": 0.8040935737729629,
+    "npc": 1674.36312405315,
+    "capex": 289.3,
+    "co2": 846.1641342967481,
+    "grid_share": 0.1556325281581007,
+    "cri": 1.0,
+    "worst_event": 1.0,
+    "cri_sidr": 0.7225498519562606
+   },
+   {
+    "rank": 8,
+    "label": "PV 1,950 + bio 800 + dg 800",
+    "closeness": 0.8027674108271777,
+    "npc": 1671.1505000921138,
+    "capex": 287.5,
+    "co2": 846.105924696748,
+    "grid_share": 0.1556325281581007,
+    "cri": 0.9953701913158732,
+    "worst_event": 0.9861105739476193,
+    "cri_sidr": 0.6965789727919581
+   },
+   {
+    "rank": 9,
+    "label": "PV 1,950 + bio 900 + dg 500",
+    "closeness": 0.8017463511546502,
+    "npc": 1701.3668222175063,
+    "capex": 302.1,
+    "co2": 602.4153144190944,
+    "grid_share": 0.1108313929623263,
+    "cri": 0.9664649517676792,
+    "worst_event": 0.9133940310713644,
+    "cri_sidr": 0.6787505786747575
+   },
+   {
+    "rank": 10,
+    "label": "PV 1,950 + bio 800 + dg 700",
+    "closeness": 0.8014093149097932,
+    "npc": 1667.9378761310777,
+    "capex": 285.7,
+    "co2": 846.0477150967481,
+    "grid_share": 0.1556325281581007,
+    "cri": 0.9938604557303624,
+    "worst_event": 0.9835192838148744,
+    "cri_sidr": 0.6712920161865782
+   }
+  ],
+  "profiles": [
+   {
+    "profile": "Cost first",
+    "design": "PV 1,950 + bio 200 + dg 1,300",
+    "npc": 1481.0009613723291,
+    "co2": 3075.00751469792,
+    "cri": 0.9938604557303624,
+    "tau_vs_critic": -0.2966428760243194,
+    "idx": 125
+   },
+   {
+    "profile": "Climate first",
+    "design": "PV 1,950 + bio 1,300 + dg 300",
+    "npc": 1868.85937549038,
+    "co2": 45.742453,
+    "cri": 0.9953701913158732,
+    "tau_vs_critic": 0.6543484007401534,
+    "idx": 85
+   },
+   {
+    "profile": "Resilience first",
+    "design": "PV 1,950 + bio 1,200 + dg 500",
+    "npc": 1829.6008363353756,
+    "co2": 123.3821809197775,
+    "cri": 1.0,
+    "tau_vs_critic": 0.5630980703145653,
+    "idx": 70
+   },
+   {
+    "profile": "Equal",
+    "design": "PV 1,950 + bio 1,100 + dg 600",
+    "npc": 1788.6298903505926,
+    "co2": 242.18204436178087,
+    "cri": 1.0,
+    "tau_vs_critic": 0.8039651070578907,
+    "idx": 69
+   },
+   {
+    "profile": "CRITIC",
+    "design": "PV 1,950 + bio 900 + dg 800",
+    "npc": 1710.989944475614,
+    "co2": 602.5681146190944,
+    "cri": 1.0,
+    "tau_vs_critic": 1.0,
+    "idx": 68
+   },
+   {
+    "profile": "Entropy",
+    "design": "PV 1,950 + bio 1,300 + dg 400",
+    "npc": 1872.032667118081,
+    "co2": 45.742453,
+    "cri": 1.0,
+    "tau_vs_critic": 0.6683055775839283,
+    "idx": 76
+   }
+  ],
+  "oat": [
+   {
+    "criterion": "npc",
+    "factor": 0.8,
+    "tau": 0.989003436426117,
+    "same_top1": true
+   },
+   {
+    "criterion": "npc",
+    "factor": 1.2,
+    "tau": 0.9869944488501191,
+    "same_top1": true
+   },
+   {
+    "criterion": "capex",
+    "factor": 0.8,
+    "tau": 0.9010309278350517,
+    "same_top1": false
+   },
+   {
+    "criterion": "capex",
+    "factor": 1.2,
+    "tau": 0.8871794871794874,
+    "same_top1": false
+   },
+   {
+    "criterion": "co2",
+    "factor": 0.8,
+    "tau": 0.9538990219402593,
+    "same_top1": true
+   },
+   {
+    "criterion": "co2",
+    "factor": 1.2,
+    "tau": 0.9560137457044675,
+    "same_top1": true
+   },
+   {
+    "criterion": "grid_share",
+    "factor": 0.8,
+    "tau": 0.9543219666931009,
+    "same_top1": true
+   },
+   {
+    "criterion": "grid_share",
+    "factor": 1.2,
+    "tau": 0.9561194818926779,
+    "same_top1": true
+   },
+   {
+    "criterion": "eens",
+    "factor": 0.8,
+    "tau": 0.9919640496960087,
+    "same_top1": true
+   },
+   {
+    "criterion": "eens",
+    "factor": 1.2,
+    "tau": 0.9938673010837961,
+    "same_top1": true
+   },
+   {
+    "criterion": "cri",
+    "factor": 0.8,
+    "tau": 0.9977795400475814,
+    "same_top1": true
+   },
+   {
+    "criterion": "cri",
+    "factor": 1.2,
+    "tau": 0.9973565952947399,
+    "same_top1": true
+   },
+   {
+    "criterion": "worst_event",
+    "factor": 0.8,
+    "tau": 0.9906952154374837,
+    "same_top1": true
+   },
+   {
+    "criterion": "worst_event",
+    "factor": 1.2,
+    "tau": 0.9876288659793817,
+    "same_top1": true
+   },
+   {
+    "criterion": "cri_sidr",
+    "factor": 0.8,
+    "tau": 0.9682791435368757,
+    "same_top1": true
+   },
+   {
+    "criterion": "cri_sidr",
+    "factor": 1.2,
+    "tau": 0.9646841131377216,
+    "same_top1": true
+   },
+   {
+    "criterion": "eau",
+    "factor": 0.8,
+    "tau": 0.9840338355802275,
+    "same_top1": true
+   },
+   {
+    "criterion": "eau",
+    "factor": 1.2,
+    "tau": 0.9802273328046526,
+    "same_top1": true
+   }
+  ],
+  "pm20": {
+   "tau_median": 0.9398889770023793,
+   "tau_p5": 0.8622257467618295,
+   "tau_min": 0.7530002643404706,
+   "share_tau_ge_08": 0.9963,
+   "same_top1": 0.6366,
+   "top5_overlap": 0.7242199999999999,
+   "n_distinct_top1": 5,
+   "top1_ids": [
+    68,
+    67,
+    66,
+    156,
+    88
+   ],
+   "top1_share": [
+    0.6366,
+    0.2417,
+    0.1045,
+    0.0149,
+    0.0023
+   ],
+   "top1_labels": [
+    "PV 1,950 + bio 900 + dg 800",
+    "PV 1,950 + bio 1,000 + dg 700",
+    "PV 1,950 + bio 800 + dg 900",
+    "PV 1,950 + bio 900 + dg 600",
+    "PV 1,950 + bio 1,000 + dg 500"
+   ]
+  },
+  "dirichlet": {
+   "tau_median": 0.6826328310864395,
+   "tau_p5": 0.3257256145915942,
+   "tau_min": -0.5223896378535555,
+   "share_tau_ge_08": 0.1594,
+   "same_top1": 0.0457,
+   "top5_overlap": 0.14102,
+   "n_distinct_top1": 123,
+   "top1_ids": [
+    70,
+    76,
+    69,
+    67,
+    68
+   ],
+   "top1_share": [
+    0.1874,
+    0.1486,
+    0.1214,
+    0.0714,
+    0.0457
+   ],
+   "top1_labels": [
+    "PV 1,950 + bio 1,200 + dg 500",
+    "PV 1,950 + bio 1,300 + dg 400",
+    "PV 1,950 + bio 1,100 + dg 600",
+    "PV 1,950 + bio 1,000 + dg 700",
+    "PV 1,950 + bio 900 + dg 800"
+   ]
+  },
+  "methods": {
+   "TOPSIS min-max": {
+    "tau": 0.05175786412899816,
+    "same_top1": false,
+    "top5_overlap": 0.0,
+    "top1": "PV 150 + wind 1,800 + bio 1,500"
+   },
+   "WSM": {
+    "tau": 0.7534232090933123,
+    "same_top1": false,
+    "top5_overlap": 0.0,
+    "top1": "PV 1,950 + bio 1,200 + dg 500"
+   },
+   "VIKOR": {
+    "tau": 0.8815754692043354,
+    "same_top1": false,
+    "top5_overlap": 0.0,
+    "top1": "PV 1,950 + bio 700 + dg 1,000"
+   }
+  },
+  "schemes": {
+   "Equal weights": {
+    "tau": 0.8039651070578907,
+    "same_top1": false,
+    "top5_overlap": 0.4,
+    "top1": "PV 1,950 + bio 1,100 + dg 600"
+   },
+   "Entropy weights": {
+    "tau": 0.6683055775839283,
+    "same_top1": false,
+    "top5_overlap": 0.0,
+    "top1": "PV 1,950 + bio 1,300 + dg 400"
+   },
+   "Four core objectives only": {
+    "tau": 0.7475019825535291,
+    "same_top1": false,
+    "top5_overlap": 0.0,
+    "top1": "PV 1,950 + bio 1,100 + dg 300",
+    "weights": {
+     "npc": 0.3407111947883893,
+     "co2": 0.29854990684258736,
+     "eens": 0.15027808820410346,
+     "cri": 0.21046081016491985
+    }
+   },
+   "Without stress criteria (6)": {
+    "tau": 0.8209886333597676,
+    "same_top1": false,
+    "top5_overlap": 0.0,
+    "top1": "PV 1,950 + bio 1,000",
+    "weights": {
+     "npc": 0.17940631274152946,
+     "capex": 0.18065958755061046,
+     "co2": 0.19292410451654074,
+     "grid_share": 0.1921356149224974,
+     "eens": 0.10603566505338544,
+     "cri": 0.1488387152154365
+    },
+    "top1_npc": 1726.617011304121,
+    "top1_cri": 0.8558605778586509
+   }
+  },
+  "consensus_top5": [
+   {
+    "design": "PV 1,950 + bio 1,000 + dg 700",
+    "mean_rank": 14.25,
+    "npc": 1749.015388875216,
+    "cri": 1.0,
+    "co2": 401.5578148572501
+   },
+   {
+    "design": "PV 1,950 + bio 1,100 + dg 600",
+    "mean_rank": 16.25,
+    "npc": 1788.6298903505926,
+    "cri": 1.0,
+    "co2": 242.18204436178087
+   },
+   {
+    "design": "PV 1,950 + bio 900 + dg 800",
+    "mean_rank": 16.5,
+    "npc": 1710.989944475614,
+    "cri": 1.0,
+    "co2": 602.5681146190944
+   },
+   {
+    "design": "PV 1,950 + bio 1,000 + dg 600",
+    "mean_rank": 17.0,
+    "npc": 1745.827347622514,
+    "cri": 0.9953701913158732,
+    "co2": 401.5359862572501
+   },
+   {
+    "design": "PV 1,950 + bio 1,100 + dg 500",
+    "mean_rank": 18.0,
+    "npc": 1785.4418490978908,
+    "cri": 0.9953701913158732,
+    "co2": 242.16021576178088
+   }
+  ],
+  "key": {
+   "cheapest": {
+    "design": "PV 1,950 + bio 0",
+    "rank": 189.0,
+    "npc": 1351.68467883048,
+    "cri": 0.3728912676626976,
+    "co2": 3979.160010200283,
+    "grid_share": 0.7326484095590706,
+    "cri_sidr": 0.1880885396099291
+   },
+   "cheapest_cri95": {
+    "design": "PV 1,950 + bio 200 + dg 1,200",
+    "rank": 138.0,
+    "npc": 1477.3409321196073,
+    "cri": 0.9664649517676792,
+    "co2": 3074.28717089792,
+    "grid_share": 0.5636553795566457,
+    "cri_sidr": 0.360306355794253
+   },
+   "max_cri": {
+    "design": "PV 1,950 + bio 1,500 + dg 200",
+    "rank": 81.0,
+    "npc": 1960.748790346342,
+    "cri": 1.0,
+    "co2": 0.9599150000000004,
+    "grid_share": 0.0001767408689922,
+    "cri_sidr": 1.0
+   },
+   "topsis_top": {
+    "design": "PV 1,950 + bio 900 + dg 800",
+    "rank": 1.0,
+    "npc": 1710.989944475614,
+    "cri": 1.0,
+    "co2": 602.5681146190944,
+    "grid_share": 0.1108313929623263,
+    "cri_sidr": 0.7874134266053755
+   }
+  },
+  "plateau": {
+   "within_001": 14,
+   "within_002": 26
+  },
+  "loo_top1_changes": 0,
+  "remove20": {
+   "tau_median": 0.9884764665036936,
+   "tau_p5": 0.9718224213111738,
+   "same_top1": 1.0
+  },
+  "cri_weights": {
+   "Equal (1/3 each)": {
+    "tau": 1.0,
+    "same_top1": true,
+    "top5_overlap": 1.0,
+    "top1": "PV 1,950 + bio 900 + dg 800",
+    "top1_cri": 1.0,
+    "w_resilience": 0.2791150049096858
+   },
+   "Robustness-heavy (.5,.3,.2)": {
+    "tau": 0.9491408934707906,
+    "same_top1": false,
+    "top5_overlap": 0.6,
+    "top1": "PV 1,950 + bio 900 + dg 600",
+    "top1_cri": 0.9962304984103586,
+    "w_resilience": 0.27705697693649217
+   },
+   "Robustness + service (.5,.5,0)": {
+    "tau": 0.887602431932329,
+    "same_top1": false,
+    "top5_overlap": 0.0,
+    "top1": "PV 1,950 + bio 900 + dg 300",
+    "top1_cri": 0.9941951586973561,
+    "w_resilience": 0.2777456411238508
+   },
+   "Service-heavy (.2,.6,.2)": {
+    "tau": 0.9258789320644992,
+    "same_top1": false,
+    "top5_overlap": 0.6,
+    "top1": "PV 1,950 + bio 900 + dg 600",
+    "top1_cri": 0.9963162734382175,
+    "w_resilience": 0.27163284299064944
+   },
+   "Autonomy-heavy (.2,.3,.5)": {
+    "tau": 0.8982817869415809,
+    "same_top1": false,
+    "top5_overlap": 0.6,
+    "top1": "PV 1,950 + bio 1,000 + dg 700",
+    "top1_cri": 1.0,
+    "w_resilience": 0.2878369993103717
+   },
+   "Autonomy only (0,0,1)": {
+    "tau": 0.5888977002379066,
+    "same_top1": false,
+    "top5_overlap": 0.0,
+    "top1": "PV 1,950 + bio 1,200 + dg 500",
+    "top1_cri": 1.0,
+    "w_resilience": 0.33663243418628525
+   }
+  },
+  "mc": [
+   {
+    "design": "Grid only",
+    "p_top1_critic": 0.0,
+    "p_top1_equal": 0.0,
+    "rank_p5": 12.0,
+    "rank_med": 12.0,
+    "rank_p95": 12.0
+   },
+   {
+    "design": "PV + 16.5 MWh battery",
+    "p_top1_critic": 0.0,
+    "p_top1_equal": 0.0,
+    "rank_p5": 11.0,
+    "rank_med": 11.0,
+    "rank_p95": 11.0
+   },
+   {
+    "design": "PV + 1,500 diesel",
+    "p_top1_critic": 0.0,
+    "p_top1_equal": 0.0,
+    "rank_p5": 5.0,
+    "rank_med": 8.0,
+    "rank_p95": 9.0
+   },
+   {
+    "design": "Cheapest: PV 1,950",
+    "p_top1_critic": 0.0,
+    "p_top1_equal": 0.0,
+    "rank_p5": 10.0,
+    "rank_med": 10.0,
+    "rank_p95": 10.0
+   },
+   {
+    "design": "PV + 300 biomass + 1100 diesel",
+    "p_top1_critic": 0.00732421875,
+    "p_top1_equal": 0.01708984375,
+    "rank_p5": 2.0,
+    "rank_med": 2.0,
+    "rank_p95": 7.0
+   },
+   {
+    "design": "PV + 700 biomass",
+    "p_top1_critic": 0.0,
+    "p_top1_equal": 0.0,
+    "rank_p5": 3.0,
+    "rank_med": 5.0,
+    "rank_p95": 7.0
+   },
+   {
+    "design": "PV + 500 biomass + 900 diesel",
+    "p_top1_critic": 0.0,
+    "p_top1_equal": 0.0,
+    "rank_p5": 3.0,
+    "rank_med": 3.0,
+    "rank_p95": 6.0
+   },
+   {
+    "design": "PV + 800 biomass + 700 diesel",
+    "p_top1_critic": 0.0048828125,
+    "p_top1_equal": 0.0,
+    "rank_p5": 2.0,
+    "rank_med": 4.0,
+    "rank_p95": 5.0
+   },
+   {
+    "design": "PV + 1,300 biomass + 400 diesel",
+    "p_top1_critic": 0.1220703125,
+    "p_top1_equal": 0.3388671875,
+    "rank_p5": 1.0,
+    "rank_med": 6.0,
+    "rank_p95": 8.0
+   },
+   {
+    "design": "Biomass 1,500 only",
+    "p_top1_critic": 0.0,
+    "p_top1_equal": 0.0,
+    "rank_p5": 4.0,
+    "rank_med": 9.0,
+    "rank_p95": 9.0
+   },
+   {
+    "design": "PV + 200 biomass + 1200 diesel",
+    "p_top1_critic": 0.494140625,
+    "p_top1_equal": 0.484375,
+    "rank_p5": 1.0,
+    "rank_med": 2.0,
+    "rank_p95": 8.0
+   },
+   {
+    "design": "PV + 900 biomass + 800 diesel",
+    "p_top1_critic": 0.37158203125,
+    "p_top1_equal": 0.15966796875,
+    "rank_p5": 1.0,
+    "rank_med": 5.0,
+    "rank_p95": 6.0
+   }
+  ],
+  "mc_draws": 2048
+ },
+ "CoxsBazar": {
+  "site": "CoxsBazar",
+  "n_alt": 212,
+  "weights": {
+   "critic": {
+    "npc": 0.1793759414170379,
+    "capex": 0.16842141164250618,
+    "co2": 0.1145472845551373,
+    "grid_share": 0.11401520506280623,
+    "eens": 0.0766181772811989,
+    "cri": 0.08948278676304981,
+    "worst_event": 0.09115640793301781,
+    "cri_sidr": 0.0836718999694385,
+    "eau": 0.08271088537580741
+   },
+   "entropy": {
+    "npc": 0.04854011899943226,
+    "capex": 0.04073989407903965,
+    "co2": 0.17925362735820222,
+    "grid_share": 0.17710822337419746,
+    "eens": 0.036410455318682436,
+    "cri": 0.10493274848105856,
+    "worst_event": 0.13518873280005803,
+    "cri_sidr": 0.1944766271522712,
+    "eau": 0.08334957243705818
+   },
+   "equal": {
+    "npc": 0.1111111111111111,
+    "capex": 0.1111111111111111,
+    "co2": 0.1111111111111111,
+    "grid_share": 0.1111111111111111,
+    "eens": 0.1111111111111111,
+    "cri": 0.1111111111111111,
+    "worst_event": 0.1111111111111111,
+    "cri_sidr": 0.1111111111111111,
+    "eau": 0.1111111111111111
+   }
+  },
+  "top10": [
+   {
+    "rank": 1,
+    "label": "PV 1,950 + bio 900 + dg 800",
+    "closeness": 0.8029455670816891,
+    "npc": 1683.9218371654476,
+    "capex": 307.5,
+    "co2": 715.2741951491591,
+    "grid_share": 0.1314904881549551,
+    "cri": 1.0,
+    "worst_event": 1.0,
+    "cri_sidr": 0.759105337569451
+   },
+   {
+    "rank": 2,
+    "label": "PV 1,950 + bio 900 + dg 700",
+    "closeness": 0.8017431043557914,
+    "npc": 1680.694463579411,
+    "capex": 305.7,
+    "co2": 715.194156949159,
+    "grid_share": 0.1314904881549551,
+    "cri": 0.9894320393946,
+    "worst_event": 0.9577281575783996,
+    "cri_sidr": 0.7264571536889011
+   },
+   {
+    "rank": 3,
+    "label": "PV 1,950 + bio 800 + dg 900",
+    "closeness": 0.8012063022980946,
+    "npc": 1647.2670219105796,
+    "capex": 289.3,
+    "co2": 953.5426008808042,
+    "grid_share": 0.1752565547809019,
+    "cri": 1.0,
+    "worst_event": 1.0,
+    "cri_sidr": 0.713593204455214
+   },
+   {
+    "rank": 4,
+    "label": "PV 1,950 + bio 1,000 + dg 700",
+    "closeness": 0.7996295139467361,
+    "npc": 1721.8027925096928,
+    "capex": 325.7,
+    "co2": 511.4379228070424,
+    "grid_share": 0.0940425875689498,
+    "cri": 1.0,
+    "worst_event": 1.0,
+    "cri_sidr": 0.803873650642366
+   },
+   {
+    "rank": 5,
+    "label": "PV 1,950 + bio 800 + dg 800",
+    "closeness": 0.79953884255983,
+    "npc": 1644.024898699542,
+    "capex": 287.5,
+    "co2": 953.4407340808044,
+    "grid_share": 0.1752565547809019,
+    "cri": 0.9894320393946,
+    "worst_event": 0.9577281575783996,
+    "cri_sidr": 0.6799673517982536
+   },
+   {
+    "rank": 6,
+    "label": "PV 1,950 + bio 1,000 + dg 600",
+    "closeness": 0.7987865102433662,
+    "npc": 1718.5950850903234,
+    "capex": 323.9,
+    "co2": 511.3869894070424,
+    "grid_share": 0.0940425875689498,
+    "cri": 0.9894320393946,
+    "worst_event": 0.9577281575783996,
+    "cri_sidr": 0.7704035059976929
+   },
+   {
+    "rank": 7,
+    "label": "PV 1,950 + bio 900 + dg 600",
+    "closeness": 0.7968151482703896,
+    "npc": 1677.4670899933744,
+    "capex": 303.9,
+    "co2": 715.114118749159,
+    "grid_share": 0.1314904881549551,
+    "cri": 0.9630314940611326,
+    "worst_event": 0.8521259762445306,
+    "cri_sidr": 0.6709764782258597
+   },
+   {
+    "rank": 8,
+    "label": "PV 1,950 + bio 800 + dg 700",
+    "closeness": 0.7944657612993701,
+    "npc": 1640.782775488505,
+    "capex": 285.7,
+    "co2": 953.3388672808044,
+    "grid_share": 0.1752565547809019,
+    "cri": 0.9630314940611326,
+    "worst_event": 0.8521259762445306,
+    "cri_sidr": 0.6300971666333647
+   },
+   {
+    "rank": 9,
+    "label": "PV 1,950 + bio 1,000 + dg 500",
+    "closeness": 0.7936321714151893,
+    "npc": 1715.3873776709545,
+    "capex": 322.1,
+    "co2": 511.3360560070423,
+    "grid_share": 0.0940425875689498,
+    "cri": 0.9630314940611326,
+    "worst_event": 0.8521259762445306,
+    "cri_sidr": 0.7003114790315257
+   },
+   {
+    "rank": 10,
+    "label": "PV 1,950 + bio 700 + dg 1,000",
+    "closeness": 0.7930771707736347,
+    "npc": 1611.8592571138229,
+    "capex": 271.1,
+    "co2": 1225.438765379704,
+    "grid_share": 0.2251844432813045,
+    "cri": 1.0,
+    "worst_event": 1.0,
+    "cri_sidr": 0.6619044687436569
+   }
+  ],
+  "profiles": [
+   {
+    "profile": "Cost first",
+    "design": "PV 1,950 + bio 200 + dg 1,500",
+    "npc": 1458.8425137772774,
+    "co2": 3074.579251042979,
+    "cri": 0.9924485040154688,
+    "tau_vs_critic": -0.26066350710900477,
+    "idx": 136
+   },
+   {
+    "profile": "Climate first",
+    "design": "PV 1,950 + bio 1,400 + dg 300",
+    "npc": 1885.9748551520613,
+    "co2": 44.93409808186668,
+    "cri": 1.0,
+    "tau_vs_critic": 0.6294375391218816,
+    "idx": 81
+   },
+   {
+    "profile": "Resilience first",
+    "design": "PV 1,950 + bio 1,300 + dg 400",
+    "npc": 1843.341355114283,
+    "co2": 116.77657034853334,
+    "cri": 1.0,
+    "tau_vs_critic": 0.5748904587320041,
+    "idx": 85
+   },
+   {
+    "profile": "Equal",
+    "design": "PV 1,950 + bio 1,100 + dg 600",
+    "npc": 1761.0350536781211,
+    "co2": 344.6784478661089,
+    "cri": 1.0,
+    "tau_vs_critic": 0.7938835732808729,
+    "idx": 78
+   },
+   {
+    "profile": "CRITIC",
+    "design": "PV 1,950 + bio 900 + dg 800",
+    "npc": 1683.9218371654476,
+    "co2": 715.2741951491591,
+    "cri": 1.0,
+    "tau_vs_critic": 1.0,
+    "idx": 76
+   },
+   {
+    "profile": "Entropy",
+    "design": "PV 1,950 + bio 1,400 + dg 300",
+    "npc": 1885.9748551520613,
+    "co2": 44.93409808186668,
+    "cri": 1.0,
+    "tau_vs_critic": 0.6633282661182153,
+    "idx": 81
+   }
+  ],
+  "oat": [
+   {
+    "criterion": "npc",
+    "factor": 0.8,
+    "tau": 0.9862290977376377,
+    "same_top1": true
+   },
+   {
+    "criterion": "npc",
+    "factor": 1.2,
+    "tau": 0.9848877760887063,
+    "same_top1": true
+   },
+   {
+    "criterion": "capex",
+    "factor": 0.8,
+    "tau": 0.900205669319503,
+    "same_top1": false
+   },
+   {
+    "criterion": "capex",
+    "factor": 1.2,
+    "tau": 0.8859876598408299,
+    "same_top1": false
+   },
+   {
+    "criterion": "co2",
+    "factor": 0.8,
+    "tau": 0.9490297773406065,
+    "same_top1": false
+   },
+   {
+    "criterion": "co2",
+    "factor": 1.2,
+    "tau": 0.9501028346597515,
+    "same_top1": true
+   },
+   {
+    "criterion": "grid_share",
+    "factor": 0.8,
+    "tau": 0.9494768845569169,
+    "same_top1": false
+   },
+   {
+    "criterion": "grid_share",
+    "factor": 1.2,
+    "tau": 0.950549941876062,
+    "same_top1": true
+   },
+   {
+    "criterion": "eens",
+    "factor": 0.8,
+    "tau": 0.9944558705177504,
+    "same_top1": true
+   },
+   {
+    "criterion": "eens",
+    "factor": 1.2,
+    "tau": 0.9957077707234196,
+    "same_top1": true
+   },
+   {
+    "criterion": "cri",
+    "factor": 0.8,
+    "tau": 0.9977644639184478,
+    "same_top1": true
+   },
+   {
+    "criterion": "cri",
+    "factor": 1.2,
+    "tau": 0.9982115711347582,
+    "same_top1": true
+   },
+   {
+    "criterion": "worst_event",
+    "factor": 0.8,
+    "tau": 0.9838147187695612,
+    "same_top1": true
+   },
+   {
+    "criterion": "worst_event",
+    "factor": 1.2,
+    "tau": 0.9814897612447466,
+    "same_top1": true
+   },
+   {
+    "criterion": "cri_sidr",
+    "factor": 0.8,
+    "tau": 0.9795224894929806,
+    "same_top1": true
+   },
+   {
+    "criterion": "cri_sidr",
+    "factor": 1.2,
+    "tau": 0.9750514173298759,
+    "same_top1": true
+   },
+   {
+    "criterion": "eau",
+    "factor": 0.8,
+    "tau": 0.9819368684610571,
+    "same_top1": true
+   },
+   {
+    "criterion": "eau",
+    "factor": 1.2,
+    "tau": 0.9796119109362427,
+    "same_top1": true
+   }
+  ],
+  "pm20": {
+   "tau_median": 0.9385674684789415,
+   "tau_p5": 0.8593355986765628,
+   "tau_min": 0.7327193060896005,
+   "share_tau_ge_08": 0.9952,
+   "same_top1": 0.5683,
+   "top5_overlap": 0.79414,
+   "n_distinct_top1": 5,
+   "top1_ids": [
+    76,
+    79,
+    82,
+    83,
+    200
+   ],
+   "top1_share": [
+    0.5683,
+    0.2904,
+    0.1354,
+    0.0058,
+    0.0001
+   ],
+   "top1_labels": [
+    "PV 1,950 + bio 900 + dg 800",
+    "PV 1,950 + bio 800 + dg 900",
+    "PV 1,950 + bio 1,000 + dg 700",
+    "PV 1,950 + bio 700 + dg 1,000",
+    "PV 1,950 + bio 900 + dg 700"
+   ]
+  },
+  "dirichlet": {
+   "tau_median": 0.6742376821961907,
+   "tau_p5": 0.35088080121613163,
+   "tau_min": -0.5045157828847359,
+   "share_tau_ge_08": 0.1396,
+   "same_top1": 0.0486,
+   "top5_overlap": 0.14158,
+   "n_distinct_top1": 127,
+   "top1_ids": [
+    85,
+    81,
+    80,
+    78,
+    82
+   ],
+   "top1_share": [
+    0.2224,
+    0.1402,
+    0.1185,
+    0.075,
+    0.065
+   ],
+   "top1_labels": [
+    "PV 1,950 + bio 1,300 + dg 400",
+    "PV 1,950 + bio 1,400 + dg 300",
+    "PV 1,950 + bio 1,200 + dg 500",
+    "PV 1,950 + bio 1,100 + dg 600",
+    "PV 1,950 + bio 1,000 + dg 700"
+   ]
+  },
+  "methods": {
+   "TOPSIS min-max": {
+    "tau": -0.002414378968076545,
+    "same_top1": false,
+    "top5_overlap": 0.0,
+    "top1": "PV 50 + wind 1,900 + bio 1,500"
+   },
+   "WSM": {
+    "tau": 0.7827953143163732,
+    "same_top1": false,
+    "top5_overlap": 0.2,
+    "top1": "PV 1,950 + bio 1,200 + dg 500"
+   },
+   "VIKOR": {
+    "tau": 0.8027362961638203,
+    "same_top1": false,
+    "top5_overlap": 0.0,
+    "top1": "PV 1,950 + bio 600 + dg 1,100"
+   }
+  },
+  "schemes": {
+   "Equal weights": {
+    "tau": 0.7938835732808729,
+    "same_top1": false,
+    "top5_overlap": 0.2,
+    "top1": "PV 1,950 + bio 1,100 + dg 600"
+   },
+   "Entropy weights": {
+    "tau": 0.6633282661182153,
+    "same_top1": false,
+    "top5_overlap": 0.0,
+    "top1": "PV 1,950 + bio 1,400 + dg 300"
+   },
+   "Four core objectives only": {
+    "tau": 0.7186801394974516,
+    "same_top1": false,
+    "top5_overlap": 0.0,
+    "top1": "PV 1,950 + bio 1,100",
+    "weights": {
+     "npc": 0.34606351559245146,
+     "co2": 0.2880041237774236,
+     "eens": 0.15140908310747597,
+     "cri": 0.21452327752264896
+    }
+   },
+   "Without stress criteria (6)": {
+    "tau": 0.7928105159617278,
+    "same_top1": false,
+    "top5_overlap": 0.0,
+    "top1": "PV 1,950 + bio 1,000",
+    "weights": {
+     "npc": 0.18579845305905346,
+     "capex": 0.17455835584567647,
+     "co2": 0.18927982253996803,
+     "grid_share": 0.1885219893358431,
+     "eens": 0.10835690976129919,
+     "cri": 0.15348446945815972
+    },
+    "top1_npc": 1699.1344496830172,
+    "top1_cri": 0.9136253621239516
+   }
+  },
+  "consensus_top5": [
+   {
+    "design": "PV 1,950 + bio 900 + dg 800",
+    "mean_rank": 14.75,
+    "npc": 1683.9218371654476,
+    "cri": 1.0,
+    "co2": 715.2741951491591
+   },
+   {
+    "design": "PV 1,950 + bio 1,000 + dg 700",
+    "mean_rank": 15.25,
+    "npc": 1721.8027925096928,
+    "cri": 1.0,
+    "co2": 511.4379228070424
+   },
+   {
+    "design": "PV 1,950 + bio 800 + dg 900",
+    "mean_rank": 17.75,
+    "npc": 1647.2670219105796,
+    "cri": 1.0,
+    "co2": 953.5426008808042
+   },
+   {
+    "design": "PV 1,950 + bio 1,100 + dg 600",
+    "mean_rank": 19.5,
+    "npc": 1761.0350536781211,
+    "cri": 1.0,
+    "co2": 344.6784478661089
+   },
+   {
+    "design": "PV 1,950 + bio 1,000 + dg 600",
+    "mean_rank": 20.5,
+    "npc": 1718.5950850903234,
+    "cri": 0.9894320393946,
+    "co2": 511.3869894070424
+   }
+  ],
+  "key": {
+   "cheapest": {
+    "design": "PV 1,950 + bio 0",
+    "rank": 207.0,
+    "npc": 1317.6147087133652,
+    "cri": 0.4732785841132447,
+    "co2": 3916.168012874345,
+    "grid_share": 0.721050229034711,
+    "cri_sidr": 0.1957840827357534
+   },
+   "cheapest_cri95": {
+    "design": "PV 1,950 + bio 200 + dg 1,400",
+    "rank": 137.0,
+    "npc": 1455.0841536912176,
+    "cri": 0.975069844622674,
+    "co2": 3073.713383242979,
+    "grid_share": 0.5627307882506545,
+    "cri_sidr": 0.39465347610685
+   },
+   "max_cri": {
+    "design": "PV 1,950 + bio 1,500 + dg 200",
+    "rank": 85.0,
+    "npc": 1929.79493838229,
+    "cri": 1.0,
+    "co2": 7.917989000000001,
+    "grid_share": 0.0014578710012377,
+    "cri_sidr": 0.9987905644952436
+   },
+   "topsis_top": {
+    "design": "PV 1,950 + bio 900 + dg 800",
+    "rank": 1.0,
+    "npc": 1683.9218371654476,
+    "cri": 1.0,
+    "co2": 715.2741951491591,
+    "grid_share": 0.1314904881549551,
+    "cri_sidr": 0.759105337569451
+   }
+  },
+  "plateau": {
+   "within_001": 10,
+   "within_002": 27
+  },
+  "loo_top1_changes": 0,
+  "remove20": {
+   "tau_median": 0.9892560859513124,
+   "tau_p5": 0.9690750951282759,
+   "same_top1": 0.9966666666666667
+  },
+  "cri_weights": {
+   "Equal (1/3 each)": {
+    "tau": 1.0,
+    "same_top1": true,
+    "top5_overlap": 1.0,
+    "top1": "PV 1,950 + bio 900 + dg 800",
+    "top1_cri": 1.0,
+    "w_resilience": 0.2643110946655061
+   },
+   "Robustness-heavy (.5,.3,.2)": {
+    "tau": 0.9563623356880981,
+    "same_top1": false,
+    "top5_overlap": 0.8,
+    "top1": "PV 1,950 + bio 900 + dg 700",
+    "top1_cri": 0.9936532674252331,
+    "w_resilience": 0.267496068532702
+   },
+   "Robustness + service (.5,.5,0)": {
+    "tau": 0.8893856746847896,
+    "same_top1": false,
+    "top5_overlap": 0.0,
+    "top1": "PV 1,950 + bio 900 + dg 200",
+    "top1_cri": 0.9896587336219667,
+    "w_resilience": 0.27579240604640937
+   },
+   "Service-heavy (.2,.6,.2)": {
+    "tau": 0.9291782169364216,
+    "same_top1": false,
+    "top5_overlap": 0.8,
+    "top1": "PV 1,950 + bio 900 + dg 700",
+    "top1_cri": 0.99365922363676,
+    "w_resilience": 0.26426720320097885
+   },
+   "Autonomy-heavy (.2,.3,.5)": {
+    "tau": 0.9119198783868373,
+    "same_top1": true,
+    "top5_overlap": 0.8,
+    "top1": "PV 1,950 + bio 900 + dg 800",
+    "top1_cri": 1.0,
+    "w_resilience": 0.26566946769342614
+   },
+   "Autonomy only (0,0,1)": {
+    "tau": 0.5841008673879997,
+    "same_top1": false,
+    "top5_overlap": 0.0,
+    "top1": "PV 1,950 + bio 1,300 + dg 400",
+    "top1_cri": 1.0,
+    "w_resilience": 0.29570483163318106
+   }
+  },
+  "mc": [
+   {
+    "design": "Grid only",
+    "p_top1_critic": 0.0,
+    "p_top1_equal": 0.0,
+    "rank_p5": 12.0,
+    "rank_med": 12.0,
+    "rank_p95": 12.0
+   },
+   {
+    "design": "PV + 16.5 MWh battery",
+    "p_top1_critic": 0.0,
+    "p_top1_equal": 0.0,
+    "rank_p5": 11.0,
+    "rank_med": 11.0,
+    "rank_p95": 11.0
+   },
+   {
+    "design": "PV + 1,500 diesel",
+    "p_top1_critic": 0.0,
+    "p_top1_equal": 0.0,
+    "rank_p5": 6.0,
+    "rank_med": 8.0,
+    "rank_p95": 9.0
+   },
+   {
+    "design": "Cheapest: PV 1,950",
+    "p_top1_critic": 0.0,
+    "p_top1_equal": 0.0,
+    "rank_p5": 10.0,
+    "rank_med": 10.0,
+    "rank_p95": 10.0
+   },
+   {
+    "design": "PV + 300 biomass + 1200 diesel",
+    "p_top1_critic": 0.0,
+    "p_top1_equal": 0.0,
+    "rank_p5": 2.0,
+    "rank_med": 2.0,
+    "rank_p95": 7.0
+   },
+   {
+    "design": "PV + 700 biomass",
+    "p_top1_critic": 0.0,
+    "p_top1_equal": 0.0,
+    "rank_p5": 3.0,
+    "rank_med": 4.0,
+    "rank_p95": 6.0
+   },
+   {
+    "design": "PV + 500 biomass + 900 diesel",
+    "p_top1_critic": 0.0,
+    "p_top1_equal": 0.0,
+    "rank_p5": 3.0,
+    "rank_med": 3.0,
+    "rank_p95": 6.0
+   },
+   {
+    "design": "PV + 800 biomass + 700 diesel",
+    "p_top1_critic": 0.0009765625,
+    "p_top1_equal": 0.0,
+    "rank_p5": 2.0,
+    "rank_med": 4.0,
+    "rank_p95": 5.0
+   },
+   {
+    "design": "PV + 1,300 biomass + 400 diesel",
+    "p_top1_critic": 0.16552734375,
+    "p_top1_equal": 0.447265625,
+    "rank_p5": 1.0,
+    "rank_med": 6.0,
+    "rank_p95": 8.0
+   },
+   {
+    "design": "Biomass 1,500 only",
+    "p_top1_critic": 0.0,
+    "p_top1_equal": 0.0,
+    "rank_p5": 3.0,
+    "rank_med": 9.0,
+    "rank_p95": 9.0
+   },
+   {
+    "design": "PV + 200 biomass + 1400 diesel",
+    "p_top1_critic": 0.50146484375,
+    "p_top1_equal": 0.50146484375,
+    "rank_p5": 1.0,
+    "rank_med": 1.0,
+    "rank_p95": 8.0
+   },
+   {
+    "design": "PV + 900 biomass + 800 diesel",
+    "p_top1_critic": 0.33203125,
+    "p_top1_equal": 0.05126953125,
+    "rank_p5": 1.0,
+    "rank_med": 5.0,
+    "rank_p95": 6.0
+   }
+  ],
+  "mc_draws": 2048
+ }
+}

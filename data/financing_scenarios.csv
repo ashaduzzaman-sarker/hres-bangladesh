@@ -1,0 +1,9 @@
+scenario_id,name,equity_share,loan_share,interest_rate,tenor_years,grace_years,source,notes
+F1,IDCOL_rooftop_standard,0.20,0.80,0.055,10,1,IDCOL,"5.0-5.5% with bank guarantee"
+F2,IDCOL_new_fund_2026,0.20,0.80,0.06,10,1,Finance Ministry / IDCOL,"Max 6% incl fees; Tk 1500 cr fund"
+F3,IDCOL_BG75,0.20,0.80,0.05,10,1,IDCOL,"5.0% when BG covers 75%"
+F4,Commercial_bank,0.30,0.70,0.12,7,0,Market,"Typical non-concessional"
+F5,Commercial_high,0.40,0.60,0.15,5,0,Market,"Stress case"
+F6,Full_equity,1.00,0.00,0.00,0,0,Assumption,"No leverage"
+F7,Soft_loan_IFI,0.25,0.75,0.04,12,2,Assumption,"Illustrative IFI terms"
+F8,IDCOL_mini_grid,0.40,0.60,0.06,8,1,IDCOL,"Historical mini/micro grid terms"

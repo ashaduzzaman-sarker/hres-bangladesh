@@ -1,0 +1,19 @@
+site,metric,value,unit,source,note
+Dhaka,ghi_annual_mean,1624,kWh/m2/yr,NASA POWER 2007-2024,"Horizontal"
+Dhaka,ghi_daily_mean,4.45,kWh/m2/day,NASA POWER,"Paper Table 1"
+Dhaka,pv_yield_horizontal,1279,kWh/kWp/yr,Derived,"With system losses ~0.86"
+Dhaka,temp_mean_annual,25.8,C,ERA5 / NASA,"Approximate"
+Dhaka,wind_speed_100m_mean,4.8,m/s,ERA5,"Capacity factor ~7.5%"
+Dhaka,wind_cf_estimated,0.075,fraction,ERA5-derived,
+CoxsBazar,ghi_annual_mean,1760,kWh/m2/yr,NASA POWER 2007-2024,"Horizontal"
+CoxsBazar,ghi_daily_mean,4.82,kWh/m2/day,NASA POWER,"Paper Table 1"
+CoxsBazar,pv_yield_horizontal,1391,kWh/kWp/yr,Derived,"Higher than Dhaka"
+CoxsBazar,temp_mean_annual,26.4,C,ERA5 / NASA,
+CoxsBazar,wind_speed_100m_mean,5.6,m/s,ERA5,"Capacity factor ~12.2%"
+CoxsBazar,wind_cf_estimated,0.122,fraction,ERA5-derived,
+Dhaka,peak_load_kw,2000,kW,Paper assumption,"Sanctioned 2500 kVA"
+CoxsBazar,peak_load_kw,2000,kW,Paper assumption,"Same for comparability"
+Dhaka,annual_energy_mwh,8760,MWh,Synthetic load,"At 1.0 pu average ~1.0 MW mean"
+CoxsBazar,annual_energy_mwh,8760,MWh,Synthetic load,
+Dhaka,critical_load_share,0.30,fraction,Evidence,"Rural health facilities 0.13-0.53; central 0.30"
+CoxsBazar,critical_load_share,0.30,fraction,Evidence,

@@ -1,0 +1,18 @@
+source,value,unit,year,reference,notes
+DoE_Article6_DNA_letter,0.61,tCO2/MWh,2025,"DoE / Article 6 DNA","Official letter used for Article 6 activities; paper central ~0.58-0.62"
+Ember_lifecycle_BD,0.69,tCO2/MWh,2024-2025,Ember,"Lifecycle intensity; higher bound"
+IFI_range_low,0.502,tCO2/MWh,2023-2025,Various IFIs,"Lower bound used in paper"
+IFI_range_high,0.565,tCO2/MWh,2023-2025,Various IFIs,
+Paper_computed_2025,0.58,tCO2/MWh,2025,Paper,"Domestic grid factor computed"
+Paper_central,0.62,tCO2/MWh,2026,Updated evidence,"Shifted toward DoE letter"
+Diesel_IPCC,2.68,kgCO2/L,Standard,IPCC,"Paper value; combustion only"
+Diesel_well_to_tank,0.55,kgCO2/L,Literature,"Upstream approx; not in paper"
+Biomass_biogenic,0.0,tCO2/MWh,Convention,"Treated as zero in paper"
+Biomass_residual,0.02,tCO2/MWh,Assumption,"Non-biogenic residual possible"
+Natural_gas_BD,0.40,tCO2/MWh,Estimate,"Illustrative; grid mix component"
+Coal_BD,0.95,tCO2/MWh,Estimate,"Illustrative"
+Grid_mix_coal_share,0.15,fraction,2025,Estimate,"Rising coal share pressure"
+Grid_mix_gas_share,0.45,fraction,2025,Estimate,
+Grid_mix_oil_share,0.10,fraction,2025,Estimate,
+Grid_mix_hydro_re_share,0.05,fraction,2025,Estimate,"Low RE share currently"
+Grid_mix_import_share,0.05,fraction,2025,Estimate,

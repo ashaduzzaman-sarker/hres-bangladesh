@@ -1,0 +1,18 @@
+site,design_name,role,pv_kw,biomass_kw,diesel_kw,battery_kwh,npc_mBDT,lcoe_BDT_kWh,co2_t_yr,eens_mwh_yr,cri,notes
+Dhaka,Grid only,reference,0,0,0,0,0,13.93,5100,0,0.15,"Pure grid; high CO2, low resilience"
+Dhaka,PV only (cheapest),cheapest,1950,0,0,0,98,8.2,2800,420,0.42,"Lowest NPC; limited resilience"
+Dhaka,PV + 16.5 MWh battery,battery,1950,0,0,16500,185,11.5,2650,180,0.68,"Storage improves EENS but costly"
+Dhaka,PV + 1500 diesel,diesel,1950,0,1500,0,142,9.8,3200,95,0.78,"Firm capacity helps CRI"
+Dhaka,PV + 200 bio + 1200 diesel,cri095,1950,200,1200,0,155,10.1,2950,65,0.96,"Cheapest CRI>=0.95"
+Dhaka,PV + 300 bio + 1100 diesel,hybrid,1950,300,1100,0,158,10.3,2900,55,0.97,
+Dhaka,PV + 900 bio + 800 diesel,topsis,1950,900,800,0,172,10.9,2700,40,0.98,"CRITIC-TOPSIS compromise"
+Dhaka,PV + 1500 biomass,biomass,1950,1500,0,0,195,12.1,2100,85,0.88,"Higher fuel cost risk"
+Dhaka,Biomass 1500 only,biomass_only,0,1500,0,0,165,14.5,1800,310,0.55,"No PV; high EENS"
+CoxsBazar,Grid only,reference,0,0,0,0,0,13.93,5100,0,0.12,"Lower baseline resilience coastal"
+CoxsBazar,PV only (cheapest),cheapest,1950,0,0,0,95,7.9,2750,380,0.40,"Slightly better yield than Dhaka"
+CoxsBazar,PV + 16.5 MWh battery,battery,1950,0,0,16500,182,11.2,2600,160,0.66,
+CoxsBazar,PV + 1500 diesel,diesel,1950,0,1500,0,140,9.6,3150,90,0.76,
+CoxsBazar,PV + 300 bio + 1200 diesel,cri095,1950,300,1200,0,158,10.2,2920,60,0.95,"Cheapest CRI>=0.95 coastal"
+CoxsBazar,PV + 900 bio + 800 diesel,topsis,1950,900,800,0,170,10.7,2680,38,0.97,"CRITIC-TOPSIS"
+CoxsBazar,PV + 1500 biomass,biomass,1950,1500,0,0,192,11.9,2050,80,0.87,
+CoxsBazar,Biomass 1500 only,biomass_only,0,1500,0,0,163,14.3,1750,290,0.52,

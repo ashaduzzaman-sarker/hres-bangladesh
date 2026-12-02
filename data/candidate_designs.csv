@@ -1,0 +1,25 @@
+site,name,pv_kw,wind_kw,battery_kwh,biomass_kw,diesel_kw,role
+Dhaka,Grid only,0,0,0,0,0,
+Dhaka,PV + 16.5 MWh battery,1950,0,16500,0,0,
+Dhaka,"PV + 1,500 diesel",1950,0,0,0,1500,
+Dhaka,"Cheapest: PV 1,950",1950,0,0,0,0,cheapest
+Dhaka,PV + 300 biomass + 1100 diesel,1950,0,0,300,1100,
+Dhaka,PV + 700 biomass,1950,0,0,700,0,
+Dhaka,PV + 500 biomass + 900 diesel,1950,0,0,500,900,
+Dhaka,PV + 800 biomass + 700 diesel,1950,0,0,800,700,
+Dhaka,"PV + 1,300 biomass + 400 diesel",1950,0,0,1300,400,
+Dhaka,"Biomass 1,500 only",0,0,0,1500,0,
+Dhaka,PV + 200 biomass + 1200 diesel,1950,0,0,200,1200,hybrid
+Dhaka,PV + 900 biomass + 800 diesel,1950,0,0,900,800,
+CoxsBazar,Grid only,0,0,0,0,0,
+CoxsBazar,PV + 16.5 MWh battery,1950,0,16500,0,0,
+CoxsBazar,"PV + 1,500 diesel",1950,0,0,0,1500,
+CoxsBazar,"Cheapest: PV 1,950",1950,0,0,0,0,cheapest
+CoxsBazar,PV + 300 biomass + 1200 diesel,1950,0,0,300,1200,
+CoxsBazar,PV + 700 biomass,1950,0,0,700,0,
+CoxsBazar,PV + 500 biomass + 900 diesel,1950,0,0,500,900,
+CoxsBazar,PV + 800 biomass + 700 diesel,1950,0,0,800,700,
+CoxsBazar,"PV + 1,300 biomass + 400 diesel",1950,0,0,1300,400,
+CoxsBazar,"Biomass 1,500 only",0,0,0,1500,0,
+CoxsBazar,PV + 200 biomass + 1400 diesel,1950,0,0,200,1400,hybrid
+CoxsBazar,PV + 900 biomass + 800 diesel,1950,0,0,900,800,

@@ -1,0 +1,9 @@
+site,design,pv,wt,bat,bio,dg,rule_op_cost_mbdt,lp_op_cost_mbdt,saving_pct,rule_eens_kwh,lp_eens_kwh
+Dhaka,cheapest,1950.0,0.0,0.0,0.0,0.0,89.372,89.372,0.0,34034.021,34034.021
+Dhaka,cheapest CRI>=0.95,1950.0,0.0,0.0,200.0,1200.0,87.545,87.545,0.0,0.0,0.0
+Dhaka,CRITIC-TOPSIS winner,1950.0,0.0,0.0,900.0,800.0,81.069,81.069,0.0,0.0,0.0
+Dhaka,"cheapest front design with battery, CRI>=0.9",1950.0,0.0,100.0,1300.0,0.0,79.805,79.614,0.239,0.0,0.0
+CoxsBazar,cheapest,1950.0,0.0,0.0,0.0,0.0,86.928,86.928,0.0,31554.205,31554.205
+CoxsBazar,cheapest CRI>=0.95,1950.0,0.0,0.0,200.0,1400.0,85.166,85.166,0.0,0.0,0.0
+CoxsBazar,CRITIC-TOPSIS winner,1950.0,0.0,0.0,900.0,800.0,79.037,79.037,0.0,0.0,0.0
+CoxsBazar,"cheapest front design with battery, CRI>=0.9",1950.0,0.0,100.0,800.0,0.0,79.718,79.552,0.208,1024.512,893.485

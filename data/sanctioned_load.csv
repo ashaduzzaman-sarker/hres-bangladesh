@@ -1,0 +1,5 @@
+site,sanctioned_kva,peak_kw,netmeter_cap_kw,voltage_level,tariff_category,notes
+Dhaka,2500,2000,1950,11 kV,MT-2 / MT-3,"Paper design peak ~2 MW; net-metering 1.21x on 2500 kVA transformer → ~1950-3000 kW range used"
+CoxsBazar,2500,2000,1950,11 kV,MT-2 / MT-3,"Same host capacity assumption for comparability; coastal site"
+Dhaka_alt,1500,1200,1200,11 kV,MT-2,"Lower sanctioned load sensitivity case"
+CoxsBazar_alt,1500,1200,1200,11 kV,MT-2,"Lower sanctioned load sensitivity case"

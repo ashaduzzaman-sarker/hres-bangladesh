@@ -1,0 +1,10 @@
+site,event,per_year,provenance,basis
+CoxsBazar,E3_Mocha,0.2,EVIDENCE,IBTrACS: 9 storms with >= 64 kt within 200 km in 44 seasons (1981-2024)
+CoxsBazar,E4_Hamoon,0.27,EVIDENCE,"IBTrACS: storms >= 34 kt within 100 km, 1981-2024"
+CoxsBazar,E5_Flood,0.5,SYNTHETIC,FFWC reports a rain-fed flood in each of 2018-2021 but no outage record; half assumed to cut supply
+CoxsBazar,E7_Gas,0.3,SYNTHETIC,National supply shortfall; one clear case (May 2023) in the record
+CoxsBazar,E1_Sidr,0.02,SYNTHETIC,About 1 in 50 years
+Dhaka,E6_Grid2026,0.5,SYNTHETIC,"PGCB transmission interruptions fell from 14 to 11 a year (FY2016-2021, national); a 6 h regional event assumed every second year"
+Dhaka,E7_Gas,0.3,SYNTHETIC,As above
+Dhaka,E2_Amphan,0.15,SYNTHETIC,"Storm-driven 24 h outage, assumed 1 in 7 years"
+Dhaka,E1_Sidr,0.01,SYNTHETIC,About 1 in 100 years

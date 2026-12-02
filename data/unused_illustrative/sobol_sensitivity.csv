@@ -1,0 +1,23 @@
+parameter,site,objective,S1_first_order,ST_total_order,rank_ST,note
+bio_fuel_straw,Dhaka,NPC,0.42,0.61,1,"Dominant cost driver when biomass present"
+bio_fuel_straw,Dhaka,CRI,0.18,0.31,3,"Affects runtime cost of firm capacity"
+bio_capex,Dhaka,NPC,0.15,0.28,2,
+diesel,Dhaka,NPC,0.09,0.19,4,
+pv_capex,Dhaka,NPC,0.08,0.17,5,
+r_real,Dhaka,NPC,0.07,0.15,6,
+bat_capex,Dhaka,NPC,0.04,0.09,8,"Limited influence at optimal designs"
+irr,Dhaka,EENS,0.12,0.22,2,"Irradiance uncertainty"
+crit,Dhaka,CRI,0.22,0.38,1,"Critical load share strongly affects CRI"
+w_au,Dhaka,CRI,0.11,0.24,2,"Autonomy weight"
+event_len,Dhaka,CRI,0.09,0.21,4,
+ef_grid,Dhaka,CO2,0.35,0.48,1,
+bio_fuel_straw,CoxsBazar,NPC,0.45,0.64,1,"Even stronger coastal because of higher bio share in resilient designs"
+bio_fuel_straw,CoxsBazar,CRI,0.16,0.29,3,
+pv_capex,CoxsBazar,NPC,0.07,0.15,5,
+diesel,CoxsBazar,NPC,0.10,0.21,3,
+crit,CoxsBazar,CRI,0.25,0.41,1,
+irr,CoxsBazar,EENS,0.14,0.25,2,"Slightly higher resource uncertainty coastal"
+ef_grid,CoxsBazar,CO2,0.33,0.46,1,
+bat_capex,CoxsBazar,NPC,0.03,0.08,9,"Storage rarely selected on front"
+wt_capex,Dhaka,NPC,0.01,0.03,12,"Wind almost never selected"
+wt_capex,CoxsBazar,NPC,0.02,0.05,10,"Slightly more relevant but still low"

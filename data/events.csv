@@ -1,0 +1,8 @@
+event,label,segments_hours_availability,storm_hours,pv_factor_in_storm,wind_factor_in_storm,start_months,in_index,sites,confidence,source
+E6_Grid2026,2026-10-27 transmission fault,2:0.0;4:0.5,0,1.0,1.0,1;2;3;4;5;6;7;8;9;10;11;12,True,Dhaka,medium,Workbook: 6 h to full restoration; 2 h out then 4 h at half supply assumed
+E3_Mocha,"Mocha, Cox's Bazar",48:0.67,24,0.2,0.0,4;5;10;11,True,CoxsBazar,low,Dhaka Tribune: about 33 % of Cox's Bazar-1 consumers out on 15 May 2023; 48 h assumed
+E4_Hamoon,"Hamoon, Cox's Bazar",48:0.0,24,0.2,0.0,4;5;10;11,True,CoxsBazar,medium,TBS: some upazilas still dark after 48 h (lower bound)
+E5_Flood,2026 flood and landslide,48:0.5,48,0.4,1.0,6;7;8,True,CoxsBazar,low,"Reuters via Dawn: outages slowed rescue, no duration; 48 h at half supply assumed"
+E7_Gas,National supply shortfall (Mocha week),48:0.85,0,1.0,1.0,1;2;3;4;5;6;7;8;9;10;11;12,True,Dhaka;CoxsBazar,medium,"Al Jazeera: supply 14-17 % below demand, 14-15 May 2023"
+E2_Amphan,"Amphan-type, 24 h outage",24:0.0,24,0.2,0.0,4;5;10;11,True,Dhaka,medium,Workbook: 24 h grid outage
+E1_Sidr,"Sidr-type, 11-day outage (stress test, not in the index)",264:0.0,24,0.2,0.0,4;5;10;11,False,Dhaka;CoxsBazar,medium,"Workbook: 264 h, many coastal areas"

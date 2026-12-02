@@ -4,7 +4,7 @@
 
 Open code, data and results for a two-site study: **Dhaka** (urban) and **Cox's Bazar** (coastal). Grid-connected systems of solar PV, wind, biomass, battery and diesel are sized for a 1 MW average load with a four-objective NSGA-II search (cost, CO₂, unserved energy, an event-based **Climate Resilience Index**). Uncertainty is quantified with Monte Carlo, Sobol indices and 28 climate × demand-growth scenarios per site, and the non-dominated designs are ranked with CRITIC–TOPSIS plus stability tests.
 
-> **Status: provisional research code.** Inputs are the author's dataset of 2026-12-01 (v3), treated as real. The site load is a calibrated synthetic profile, event frequencies are assumed, straw/plant/diesel-set prices are preliminary and each state uses one typical year. Results are suitable for method demonstration and sensitivity analysis, not for investment decisions, until validated with utility and field records. See [Limitations](#limitations-and-open-issues).
+> **Status: provisional research code.** Inputs are the dataset of 2026-12-01, treated as real. The site load is a calibrated synthetic profile, event frequencies are assumed, straw/plant/diesel-set prices are preliminary and each state uses one typical year. Results are suitable for method demonstration and sensitivity analysis, not for investment decisions, until validated with utility and field records. See [Limitations](#limitations-and-open-issues).
 
 ---
 
